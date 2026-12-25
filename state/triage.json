@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T21:55:46+00:00",
+  "generated_at": "2026-12-25T02:22:35+00:00",
   "repo": "kubernetes-sigs/headlamp",
-  "open_prs_total": 682,
+  "open_prs_total": 684,
   "open_drafts_total": 11,
   "actionable_total": 323,
   "tracked_total": 34,
@@ -296,7 +296,7 @@
         "author": "guillaumebernard84",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-23T22:45:50Z",
-        "days_since_update": 30,
+        "days_since_update": 31,
         "labels": [
           "documentation",
           "kind/feature",
@@ -325,7 +325,7 @@
         "author": "Dhruv-Kumar-Singh",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-23T22:55:38Z",
-        "days_since_update": 30,
+        "days_since_update": 31,
         "labels": [
           "kind/bug",
           "kind/feature",
@@ -354,7 +354,7 @@
         "author": "Anand-240",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-23T23:27:46Z",
-        "days_since_update": 30,
+        "days_since_update": 31,
         "labels": [
           "kind/feature",
           "frontend",
@@ -436,7 +436,7 @@
         "author": "RajPrakash681",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-28T01:40:26Z",
-        "days_since_update": 26,
+        "days_since_update": 27,
         "labels": [
           "cncf-cla: yes",
           "lifecycle/stale",
@@ -658,7 +658,7 @@
         "author": "Saloni3494",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-29T22:26:54Z",
-        "days_since_update": 24,
+        "days_since_update": 25,
         "labels": [
           "kind/bug",
           "frontend",
@@ -845,7 +845,7 @@
         "author": "saltbo",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-04T22:29:03Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "backend",
@@ -873,7 +873,7 @@
         "author": "Anand-240",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-04T22:33:36Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "kind/feature",
@@ -902,7 +902,7 @@
         "author": "yashveersinghh",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-04T22:35:36Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "frontend",
@@ -930,7 +930,7 @@
         "author": "SiddharthSingh-iitbhu",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-04T22:46:48Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "frontend",
@@ -1608,7 +1608,7 @@
         "author": "gambtho",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-16T00:50:15Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "backend",
           "testing",
@@ -1684,20 +1684,29 @@
         }
       },
       {
-        "number": 8865,
-        "title": "frontend: node: Gate the Drain action on update, not delete",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8865",
-        "author": "anuraggdubey",
+        "number": 7646,
+        "title": "backend: add --oidc-use-impersonation to fix 401s when the API server doesn't trust the OIDC issuer",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7646",
+        "author": "T-Chittibabu",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T08:38:54Z",
-        "days_since_update": 6,
+        "updated_at": "2026-12-24T22:47:22Z",
+        "days_since_update": 0,
         "labels": [
+          "kind/bug",
+          "documentation",
+          "kind/feature",
+          "backend",
+          "testing",
+          "oidc",
+          "e2e-tests",
           "cncf-cla: yes",
-          "size/XXL"
+          "priority/important-longterm",
+          "size/XXL",
+          "collab"
         ],
         "mergeable": "CONFLICTING",
         "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
+        "check_state": "FAILURE",
         "action": {
           "priority": "ask author to rebase",
           "recommended_label": "needs-rebase",
@@ -1708,28 +1717,26 @@
         }
       },
       {
-        "number": 7646,
-        "title": "backend: add --oidc-use-impersonation to fix 401s when the API server doesn't trust the OIDC issuer",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7646",
-        "author": "T-Chittibabu",
+        "number": 8865,
+        "title": "frontend: node: Gate the Drain action on update, not delete",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8865",
+        "author": "anuraggdubey",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T15:51:10Z",
-        "days_since_update": 6,
+        "updated_at": "2026-12-24T22:48:03Z",
+        "days_since_update": 0,
         "labels": [
           "kind/bug",
-          "documentation",
-          "kind/feature",
           "backend",
+          "frontend",
           "testing",
-          "oidc",
+          "e2e-tests",
           "cncf-cla: yes",
-          "priority/important-longterm",
-          "size/XXL",
-          "collab"
+          "kind/regression",
+          "size/XXL"
         ],
         "mergeable": "CONFLICTING",
         "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
+        "check_state": "FAILURE",
         "action": {
           "priority": "ask author to rebase",
           "recommended_label": "needs-rebase",
@@ -2007,7 +2014,7 @@
         "author": "AYUSH-P-SINGH",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-28T01:28:25Z",
-        "days_since_update": 26,
+        "days_since_update": 27,
         "labels": [
           "kind/bug",
           "backend",
@@ -2036,7 +2043,7 @@
         "author": "unlikelyzero",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-28T01:31:08Z",
-        "days_since_update": 26,
+        "days_since_update": 27,
         "labels": [
           "cncf-cla: yes",
           "needs-rebase",
@@ -2180,7 +2187,7 @@
         "author": "codewithsarang",
         "bucket": "needs_rebase",
         "updated_at": "2026-11-29T22:07:06Z",
-        "days_since_update": 24,
+        "days_since_update": 25,
         "labels": [
           "kind/bug",
           "frontend",
@@ -2237,7 +2244,7 @@
         "author": "mayurgalhate",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-16T00:36:20Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "needs-rebase",
@@ -2322,7 +2329,7 @@
         "author": "Pragati5-DEBUG",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-16T22:20:49Z",
-        "days_since_update": 7,
+        "days_since_update": 8,
         "labels": [
           "cncf-cla: yes",
           "needs-rebase",
@@ -2348,7 +2355,7 @@
         "author": "vk3089790-arch",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-16T23:52:50Z",
-        "days_since_update": 7,
+        "days_since_update": 8,
         "labels": [
           "cncf-cla: yes",
           "needs-rebase",
@@ -2373,136 +2380,11 @@
         "author": "mayurgalhate",
         "bucket": "needs_rebase",
         "updated_at": "2026-12-16T23:58:20Z",
-        "days_since_update": 7,
+        "days_since_update": 8,
         "labels": [
           "cncf-cla: yes",
           "needs-rebase",
           "size/XXL"
-        ],
-        "mergeable": "CONFLICTING",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to rebase",
-          "recommended_label": "needs-rebase",
-          "label_already_applied": true,
-          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
-          "is_tracked": true,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9542,
-        "title": "frontend: stateless: Replace existing contexts on store",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9542",
-        "author": "harshalsp07",
-        "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T04:57:11Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "needs-rebase",
-          "size/XL"
-        ],
-        "mergeable": "CONFLICTING",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to rebase",
-          "recommended_label": "needs-rebase",
-          "label_already_applied": true,
-          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
-          "is_tracked": true,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9464,
-        "title": "auth: Stop infinite OIDC tabs when exec credentials expire",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9464",
-        "author": "harshalsp07",
-        "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T04:57:15Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "needs-rebase",
-          "size/XXL"
-        ],
-        "mergeable": "CONFLICTING",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to rebase",
-          "recommended_label": "needs-rebase",
-          "label_already_applied": true,
-          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
-          "is_tracked": true,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9160,
-        "title": "backend: kubeconfig: Trust a changed certificate-authority file",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9160",
-        "author": "arshil42",
-        "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T04:57:26Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "needs-rebase",
-          "size/L"
-        ],
-        "mergeable": "CONFLICTING",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to rebase",
-          "recommended_label": "needs-rebase",
-          "label_already_applied": true,
-          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
-          "is_tracked": true,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9113,
-        "title": "frontend: Resource: Add resource comparison & GitHub-style YAML diff viewer",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9113",
-        "author": "harshalsp07",
-        "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T04:57:30Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "needs-rebase",
-          "size/XXL"
-        ],
-        "mergeable": "CONFLICTING",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to rebase",
-          "recommended_label": "needs-rebase",
-          "label_already_applied": true,
-          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
-          "is_tracked": true,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9489,
-        "title": "frontend: NavigationTabs: Keep every selected cluster in tab links",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9489",
-        "author": "Pradyuman-aviator",
-        "bucket": "needs_rebase",
-        "updated_at": "2026-12-18T09:27:12Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "needs-rebase",
-          "size/M"
         ],
         "mergeable": "CONFLICTING",
         "review_decision": null,
@@ -2546,18 +2428,83 @@
         }
       },
       {
-        "number": 9783,
-        "title": "backend: exec: Add API to cancel credential plugins",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9783",
-        "author": "yuki681",
+        "number": 5778,
+        "title": "feat: Add configurable external links to sidebar via Helm values",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/5778",
+        "author": "Rohith-Saran",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-21T22:55:51Z",
-        "days_since_update": 2,
+        "updated_at": "2026-12-24T00:15:34Z",
+        "days_since_update": 1,
         "labels": [
+          "kind/feature",
+          "backend",
+          "frontend",
+          "testing",
+          "dx",
+          "oidc",
+          "charts",
           "cncf-cla: yes",
           "needs-rebase",
-          "do-not-merge/hold",
-          "size/XXL"
+          "size/XL",
+          "lifecycle/rotten"
+        ],
+        "mergeable": "CONFLICTING",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to rebase",
+          "recommended_label": "needs-rebase",
+          "label_already_applied": true,
+          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
+          "is_tracked": true,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6918,
+        "title": "frontend: Lists: Reflect the search filter in the URL",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6918",
+        "author": "Adi-204",
+        "bucket": "needs_rebase",
+        "updated_at": "2026-12-24T22:42:39Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "cncf-cla: yes",
+          "needs-rebase",
+          "lifecycle/rotten",
+          "size/M",
+          "gatewayAPI",
+          "collab"
+        ],
+        "mergeable": "CONFLICTING",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to rebase",
+          "recommended_label": "needs-rebase",
+          "label_already_applied": true,
+          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
+          "is_tracked": true,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9380,
+        "title": "releaser: Pin default govulncheck and hadolint versions",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9380",
+        "author": "HarshPopat23",
+        "bucket": "needs_rebase",
+        "updated_at": "2026-12-24T22:43:20Z",
+        "days_since_update": 0,
+        "labels": [
+          "dependencies",
+          "windows",
+          "testing",
+          "cncf-cla: yes",
+          "needs-rebase",
+          "size/L"
         ],
         "mergeable": "CONFLICTING",
         "review_decision": null,
@@ -2577,10 +2524,13 @@
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9637",
         "author": "skoeva",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-21T22:58:00Z",
-        "days_since_update": 2,
+        "updated_at": "2026-12-24T22:43:25Z",
+        "days_since_update": 0,
         "labels": [
           "security",
+          "app",
+          "testing",
+          "dx",
           "CI",
           "github_actions",
           "cncf-cla: yes",
@@ -2601,14 +2551,104 @@
         }
       },
       {
-        "number": 9380,
-        "title": "releaser: Pin default govulncheck and hadolint versions",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9380",
-        "author": "HarshPopat23",
+        "number": 9783,
+        "title": "backend: exec: Add API to cancel credential plugins",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9783",
+        "author": "yuki681",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-21T23:07:49Z",
-        "days_since_update": 2,
+        "updated_at": "2026-12-24T22:43:27Z",
+        "days_since_update": 0,
         "labels": [
+          "kind/feature",
+          "backend",
+          "plugins",
+          "testing",
+          "cncf-cla: yes",
+          "needs-rebase",
+          "do-not-merge/hold",
+          "size/XXL"
+        ],
+        "mergeable": "CONFLICTING",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to rebase",
+          "recommended_label": "needs-rebase",
+          "label_already_applied": true,
+          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
+          "is_tracked": true,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9489,
+        "title": "frontend: NavigationTabs: Keep every selected cluster in tab links",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9489",
+        "author": "Pradyuman-aviator",
+        "bucket": "needs_rebase",
+        "updated_at": "2026-12-24T22:47:54Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "needs-rebase",
+          "size/M"
+        ],
+        "mergeable": "CONFLICTING",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to rebase",
+          "recommended_label": "needs-rebase",
+          "label_already_applied": true,
+          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
+          "is_tracked": true,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9113,
+        "title": "frontend: Resource: Add resource comparison & GitHub-style YAML diff viewer",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9113",
+        "author": "harshalsp07",
+        "bucket": "needs_rebase",
+        "updated_at": "2026-12-24T22:48:17Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "a11y",
+          "testing",
+          "cncf-cla: yes",
+          "needs-rebase",
+          "size/XXL"
+        ],
+        "mergeable": "CONFLICTING",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to rebase",
+          "recommended_label": "needs-rebase",
+          "label_already_applied": true,
+          "recommended_comment": "This PR has merge conflicts with the base branch. Please rebase\nagainst `main` and resolve the conflicts so reviewers can take\nanother look.\n",
+          "is_tracked": true,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9160,
+        "title": "backend: kubeconfig: Trust a changed certificate-authority file",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9160",
+        "author": "arshil42",
+        "bucket": "needs_rebase",
+        "updated_at": "2026-12-24T22:48:22Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "testing",
           "cncf-cla: yes",
           "needs-rebase",
           "size/L"
@@ -2626,21 +2666,27 @@
         }
       },
       {
-        "number": 6918,
-        "title": "frontend: Lists: Reflect the search filter in the URL",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6918",
-        "author": "Adi-204",
+        "number": 9464,
+        "title": "auth: Stop infinite OIDC tabs when exec credentials expire",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9464",
+        "author": "harshalsp07",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-22T09:58:33Z",
-        "days_since_update": 2,
+        "updated_at": "2026-12-24T22:48:28Z",
+        "days_since_update": 0,
         "labels": [
+          "kind/bug",
+          "kind/feature",
+          "backend",
+          "frontend",
+          "testing",
+          "oidc",
           "cncf-cla: yes",
           "needs-rebase",
-          "lifecycle/rotten",
-          "size/M"
+          "size/XXL",
+          "collab"
         ],
         "mergeable": "CONFLICTING",
-        "review_decision": "CHANGES_REQUESTED",
+        "review_decision": null,
         "check_state": "FAILURE",
         "action": {
           "priority": "ask author to rebase",
@@ -2652,28 +2698,24 @@
         }
       },
       {
-        "number": 5778,
-        "title": "feat: Add configurable external links to sidebar via Helm values",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/5778",
-        "author": "Rohith-Saran",
+        "number": 9542,
+        "title": "frontend: stateless: Replace existing contexts on store",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9542",
+        "author": "harshalsp07",
         "bucket": "needs_rebase",
-        "updated_at": "2026-12-24T00:15:34Z",
+        "updated_at": "2026-12-24T22:48:32Z",
         "days_since_update": 0,
         "labels": [
-          "kind/feature",
-          "backend",
+          "kind/bug",
           "frontend",
           "testing",
-          "dx",
-          "oidc",
-          "charts",
           "cncf-cla: yes",
           "needs-rebase",
           "size/XL",
-          "lifecycle/rotten"
+          "collab"
         ],
         "mergeable": "CONFLICTING",
-        "review_decision": "CHANGES_REQUESTED",
+        "review_decision": null,
         "check_state": "FAILURE",
         "action": {
           "priority": "ask author to rebase",
@@ -2845,7 +2887,7 @@
         "author": "GuTS805",
         "bucket": "ci_failing",
         "updated_at": "2026-12-01T01:38:33Z",
-        "days_since_update": 23,
+        "days_since_update": 24,
         "labels": [
           "kind/bug",
           "frontend",
@@ -2897,7 +2939,7 @@
         "author": "harshitnub077",
         "bucket": "ci_failing",
         "updated_at": "2026-12-04T22:26:54Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "backend",
@@ -3122,7 +3164,7 @@
         "author": "9p-tech",
         "bucket": "ci_failing",
         "updated_at": "2026-12-13T00:02:17Z",
-        "days_since_update": 11,
+        "days_since_update": 12,
         "labels": [
           "cncf-cla: yes",
           "size/S"
@@ -3295,7 +3337,7 @@
         "author": "arshil42",
         "bucket": "ci_failing",
         "updated_at": "2026-12-15T23:25:41Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/L"
@@ -3319,7 +3361,7 @@
         "author": "pablomanjarres",
         "bucket": "ci_failing",
         "updated_at": "2026-12-16T00:01:39Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: no",
           "size/M"
@@ -3415,30 +3457,6 @@
         }
       },
       {
-        "number": 9674,
-        "title": "backend: kubeconfig: Resolve references across kubeconfig files",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9674",
-        "author": "anuraggdubey",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-18T08:10:59Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
         "number": 6277,
         "title": "frontend: ReplicaSet/DaemonSet: Limit selector labels and truncate length",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/6277",
@@ -3453,203 +3471,6 @@
           "e2e-tests",
           "cncf-cla: yes",
           "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 8461,
-        "title": "backend: serviceproxy: Add optional Service port selection",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8461",
-        "author": "Sidharth-Singh10",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-21T13:18:27Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9560,
-        "title": "backend: bump the go-minor-patch group across 1 directory with 24 updates",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9560",
-        "author": "dependabot",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-22T03:13:31Z",
-        "days_since_update": 2,
-        "labels": [
-          "dependencies",
-          "go",
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9557,
-        "title": "github: bump the actions-minor-patch group across 1 directory with 13 updates",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9557",
-        "author": "dependabot",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-22T03:19:18Z",
-        "days_since_update": 2,
-        "labels": [
-          "dependencies",
-          "github_actions",
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9760,
-        "title": "frontend: Overview: Paginate the cluster Events list",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9760",
-        "author": "ubermensch177",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-22T20:38:17Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9709,
-        "title": "app: Pair headless browsers with the local backend",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9709",
-        "author": "ubermensch177",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-22T21:56:27Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9825,
-        "title": "frontend: Fix subtitle color contrast in SelectionBreadcrumbs",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9825",
-        "author": "Suryansh1714",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-23T04:08:38Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: no",
-          "size/S"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 9458,
-        "title": "frontend: storage: Distinguish empty and unset StorageClass in PVC views",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9458",
-        "author": "ubermensch177",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-23T18:00:53Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "FAILURE",
-        "action": {
-          "priority": "ask author to fix CI",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
-        "number": 7328,
-        "title": "Fix clusters randomly requiring an ID token after a kubeconfig reload",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7328",
-        "author": "krsatyamthakur-droid",
-        "bucket": "ci_failing",
-        "updated_at": "2026-12-23T19:54:30Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "lifecycle/stale",
-          "size/XL"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
@@ -3692,16 +3513,20 @@
         }
       },
       {
-        "number": 9802,
-        "title": "frontend: Add resource action providers for plugins",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9802",
-        "author": "rootp1",
+        "number": 9892,
+        "title": "backend: multiplexer: Close removed context subscriptions",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9892",
+        "author": "harshalsp07",
         "bucket": "ci_failing",
-        "updated_at": "2026-12-24T17:55:42Z",
+        "updated_at": "2026-12-24T22:37:56Z",
         "days_since_update": 0,
         "labels": [
+          "kind/bug",
+          "backend",
+          "testing",
           "cncf-cla: yes",
-          "size/XL"
+          "size/L",
+          "collab"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": null,
@@ -3716,14 +3541,283 @@
         }
       },
       {
-        "number": 9892,
-        "title": "backend: multiplexer: Close removed context subscriptions",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9892",
-        "author": "harshalsp07",
+        "number": 9802,
+        "title": "frontend: Add resource action providers for plugins",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9802",
+        "author": "rootp1",
         "bucket": "ci_failing",
-        "updated_at": "2026-12-24T19:38:55Z",
+        "updated_at": "2026-12-24T22:38:11Z",
         "days_since_update": 0,
         "labels": [
+          "documentation",
+          "kind/feature",
+          "frontend",
+          "plugins",
+          "testing",
+          "headlamp-plugin",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 7328,
+        "title": "Fix clusters randomly requiring an ID token after a kubeconfig reload",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7328",
+        "author": "krsatyamthakur-droid",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:39:39Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "frontend",
+          "testing",
+          "oidc",
+          "cncf-cla: yes",
+          "lifecycle/stale",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9458,
+        "title": "frontend: storage: Distinguish empty and unset StorageClass in PVC views",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9458",
+        "author": "ubermensch177",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:40:06Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/M",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9825,
+        "title": "frontend: Fix subtitle color contrast in SelectionBreadcrumbs",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9825",
+        "author": "Suryansh1714",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:41:26Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "a11y",
+          "resourceMap",
+          "cncf-cla: no",
+          "size/S",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9709,
+        "title": "app: Pair headless browsers with the local backend",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9709",
+        "author": "ubermensch177",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:41:37Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "documentation",
+          "backend",
+          "frontend",
+          "security",
+          "app",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9760,
+        "title": "frontend: Overview: Paginate the cluster Events list",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9760",
+        "author": "ubermensch177",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:41:43Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9557,
+        "title": "github: bump the actions-minor-patch group across 1 directory with 13 updates",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9557",
+        "author": "dependabot",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:43:05Z",
+        "days_since_update": 0,
+        "labels": [
+          "dependencies",
+          "security",
+          "performance",
+          "oidc",
+          "github_actions",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9560,
+        "title": "backend: bump the go-minor-patch group across 1 directory with 24 updates",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9560",
+        "author": "dependabot",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:43:15Z",
+        "days_since_update": 0,
+        "labels": [
+          "backend",
+          "dependencies",
+          "go",
+          "AKS",
+          "oidc",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 8461,
+        "title": "backend: serviceproxy: Add optional Service port selection",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8461",
+        "author": "Sidharth-Singh10",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:44:03Z",
+        "days_since_update": 0,
+        "labels": [
+          "documentation",
+          "kind/feature",
+          "backend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "FAILURE",
+        "action": {
+          "priority": "ask author to fix CI",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "CI checks are failing on the latest commit. Please review the\nfailed jobs and push a fix.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9674,
+        "title": "backend: kubeconfig: Resolve references across kubeconfig files",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9674",
+        "author": "anuraggdubey",
+        "bucket": "ci_failing",
+        "updated_at": "2026-12-24T22:48:06Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "testing",
           "cncf-cla: yes",
           "size/L"
         ],
@@ -4051,7 +4145,7 @@
         "author": "Utkarsh-sharma47",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-11-24T01:06:59Z",
-        "days_since_update": 30,
+        "days_since_update": 31,
         "labels": [
           "cncf-cla: yes",
           "size/S"
@@ -4278,7 +4372,7 @@
         "author": "Sauvi72",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-11-28T01:27:35Z",
-        "days_since_update": 26,
+        "days_since_update": 27,
         "labels": [
           "cncf-cla: yes",
           "size/M"
@@ -4607,7 +4701,7 @@
         "author": "harshitnub077",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-04T22:25:54Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "kind/bug",
           "backend",
@@ -4863,7 +4957,7 @@
         "author": "somewherelostt",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-06T23:33:17Z",
-        "days_since_update": 17,
+        "days_since_update": 18,
         "labels": [
           "cncf-cla: yes",
           "size/L"
@@ -5470,7 +5564,7 @@
         "author": "arshil42",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-08T22:02:55Z",
-        "days_since_update": 15,
+        "days_since_update": 16,
         "labels": [
           "cncf-cla: yes",
           "size/XL"
@@ -5694,7 +5788,7 @@
         "author": "anuraggdubey",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-10T22:36:11Z",
-        "days_since_update": 13,
+        "days_since_update": 14,
         "labels": [
           "cncf-cla: yes",
           "size/L"
@@ -5718,7 +5812,7 @@
         "author": "vk3089790-arch",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-11T02:22:04Z",
-        "days_since_update": 13,
+        "days_since_update": 14,
         "labels": [
           "cncf-cla: yes",
           "size/XXL"
@@ -6464,7 +6558,7 @@
         "author": "lnuxe",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-15T01:49:25Z",
-        "days_since_update": 9,
+        "days_since_update": 10,
         "labels": [
           "cncf-cla: yes",
           "size/M"
@@ -6547,7 +6641,7 @@
         "author": "Pulkit7070",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-15T22:08:10Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/L",
@@ -6572,7 +6666,7 @@
         "author": "arshil42",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-15T23:25:33Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/XXL"
@@ -6596,7 +6690,7 @@
         "author": "arshil42",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-15T23:25:46Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/L"
@@ -6620,7 +6714,7 @@
         "author": "arshil42",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-15T23:25:51Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/XL"
@@ -6644,7 +6738,7 @@
         "author": "ToniAdreal",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-16T00:09:27Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "cncf-cla: yes",
           "size/L"
@@ -6668,7 +6762,7 @@
         "author": "csuich2",
         "bucket": "waiting_on_reviewer",
         "updated_at": "2026-12-16T00:49:33Z",
-        "days_since_update": 8,
+        "days_since_update": 9,
         "labels": [
           "kind/bug",
           "backend",
@@ -7024,260 +7118,6 @@
         }
       },
       {
-        "number": 9138,
-        "title": "app: Read the kubeconfig path given as an argument again",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9138",
-        "author": "Pulkit7070",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T04:57:29Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9677,
-        "title": "backend: portforward: Retry transient Pod status failures",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9677",
-        "author": "anuraggdubey",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T07:49:10Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9091,
-        "title": "frontend: api/v2: Pause Kubernetes watches in hidden tabs",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9091",
-        "author": "sentoz",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T09:06:08Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8990,
-        "title": "backend: plugins: Stop watcher goroutines and close event channels on cancel",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8990",
-        "author": "mahesh-09-12",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T12:50:42Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 5927,
-        "title": "make application logo clickable",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/5927",
-        "author": "CygnusMaximillian",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T14:35:30Z",
-        "days_since_update": 6,
-        "labels": [
-          "kind/feature",
-          "backend",
-          "frontend",
-          "cncf-cla: yes",
-          "lifecycle/stale",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9070,
-        "title": "frontend: Preserve settings view event semantics",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9070",
-        "author": "CygnusMaximillian",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T14:36:19Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9069,
-        "title": "frontend: Keep SimpleTable pagination in sync with URL",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9069",
-        "author": "CygnusMaximillian",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T17:15:23Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 6618,
-        "title": "app: MCP: Add permissions center",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6618",
-        "author": "rootp1",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T17:41:10Z",
-        "days_since_update": 6,
-        "labels": [
-          "kind/feature",
-          "app",
-          "testing",
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 6591,
-        "title": "frontend: ErrorPage: fix heading nesting for rich messages",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6591",
-        "author": "rootp1",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T18:14:41Z",
-        "days_since_update": 6,
-        "labels": [
-          "kind/bug",
-          "frontend",
-          "testing",
-          "cncf-cla: yes",
-          "lifecycle/stale",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 6461,
-        "title": "backend: k8cache: derive real API group/scope in cached auth error responses",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6461",
-        "author": "rootp1",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T18:14:41Z",
-        "days_since_update": 6,
-        "labels": [
-          "backend",
-          "testing",
-          "cncf-cla: yes",
-          "lifecycle/stale",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
         "number": 6846,
         "title": "frontend: Add Copy as kubectl command action to resource detail pages",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/6846",
@@ -7293,129 +7133,6 @@
           "lifecycle/stale",
           "size/XXL",
           "gatewayAPI"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9702,
-        "title": "frontend: NetworkPolicyList: Derive Type from policyTypes",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9702",
-        "author": "mayurgalhate",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-18T18:31:18Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8838,
-        "title": "frontend: Event: Find kubelet events of a Node again",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8838",
-        "author": "Darshanpawar7",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-19T04:07:03Z",
-        "days_since_update": 5,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9026,
-        "title": "frontend: CronJob: Spawn Jobs without blocking owner deletion",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9026",
-        "author": "Darshanpawar7",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-19T04:07:11Z",
-        "days_since_update": 5,
-        "labels": [
-          "cncf-cla: yes",
-          "size/S"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9253,
-        "title": "frontend: apply: Report the create error when update finds nothing",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9253",
-        "author": "Darshanpawar7",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-19T04:07:36Z",
-        "days_since_update": 5,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 6763,
-        "title": "frontend: gate Gateway API sidebar entry on cluster API discovery",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6763",
-        "author": "rootp1",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-19T04:45:40Z",
-        "days_since_update": 5,
-        "labels": [
-          "kind/bug",
-          "frontend",
-          "testing",
-          "cncf-cla: yes",
-          "size/XXL"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
@@ -7449,30 +7166,6 @@
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9137,
-        "title": "frontend: Settings: Translate hardcoded strings in cluster settings",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9137",
-        "author": "03abhishek-kumar",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-19T14:18:58Z",
-        "days_since_update": 5,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
         "check_state": "PENDING",
         "action": {
           "priority": "ping reviewer for re-review",
@@ -7526,344 +7219,6 @@
           "testing",
           "cncf-cla: yes",
           "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8872,
-        "title": "docs: tutorials/development: Align Node version, Windows setup, and start scripts",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8872",
-        "author": "Akshitasagar07",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-20T08:20:45Z",
-        "days_since_update": 4,
-        "labels": [
-          "cncf-cla: yes",
-          "size/S"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8512,
-        "title": "frontend: k8s: Prevent stale cluster pagination updates",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8512",
-        "author": "Akshitasagar07",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-20T08:21:09Z",
-        "days_since_update": 4,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8309,
-        "title": "frontend: i18n: Add missing Turkish glossary translations",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8309",
-        "author": "bartan34",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-20T14:50:11Z",
-        "days_since_update": 4,
-        "labels": [
-          "kind/feature",
-          "frontend",
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 7412,
-        "title": "frontend: EditorDialog: Report all failures on multi-resource apply",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7412",
-        "author": "beep-boopp",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-20T17:22:02Z",
-        "days_since_update": 4,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8817,
-        "title": "frontend: resourceMap: Add tests for GraphView and relations",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8817",
-        "author": "r0c0y",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-20T18:36:09Z",
-        "days_since_update": 4,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8837,
-        "title": "frontend: Resource: Let env override envFrom variables",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8837",
-        "author": "Darshanpawar7",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T04:10:34Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9733,
-        "title": "frontend: RollbackButton: Keep revision history stable across watch updates",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9733",
-        "author": "dipansumishra9797-sudo",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T06:01:34Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9525,
-        "title": "frontend: registry: Fix deprecated API replacement hints",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9525",
-        "author": "bartan34",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T06:29:17Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9484,
-        "title": "backend: serviceproxy: Restrict redirects to service origin",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9484",
-        "author": "anuraggdubey",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T14:38:44Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8808,
-        "title": "frontend: Sidebar: Add unit tests for NavigationTabs, useSidebarItems",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8808",
-        "author": "Anurag1428",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T14:56:00Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9739,
-        "title": "frontend: ResourceQuota: Parse CPU quotas with the k suffix",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9739",
-        "author": "learnerabhinavdwivedi-droid",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T16:17:02Z",
-        "days_since_update": 3,
-        "labels": [
-          "cncf-cla: yes",
-          "size/S"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9419,
-        "title": "frontend: ClusterChooserPopup: Switch to a cluster picked in multi-cluster view",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9419",
-        "author": "somewherelostt",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-21T23:05:41Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9737,
-        "title": "frontend: project: Keep long names that truncate on a dash",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9737",
-        "author": "lbarrosby",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-22T09:25:32Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/S"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9170,
-        "title": "frontend: Advanced Search: Keep names when saved search writes fail",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9170",
-        "author": "verdhanyash",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-22T09:41:28Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
@@ -7936,54 +7291,6 @@
         }
       },
       {
-        "number": 9691,
-        "title": "frontend: Diagnostics: Preserve pod eviction reasons",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9691",
-        "author": "aarav-pathak",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-22T14:19:50Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9635,
-        "title": "app: MCP: Stop previous MCP server when switching clusters",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9635",
-        "author": "sakshamshokeen7",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-22T19:58:08Z",
-        "days_since_update": 2,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
         "number": 4908,
         "title": "Use monospace font for xterm terminal and logs",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/4908",
@@ -8027,89 +7334,6 @@
           "cncf-cla: yes",
           "size/L",
           "collab"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9640,
-        "title": "frontend: Slim initial bundle and remove redundant dependencies",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9640",
-        "author": "skoeva",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-22T23:32:54Z",
-        "days_since_update": 1,
-        "labels": [
-          "frontend",
-          "dependencies",
-          "javascript",
-          "performance",
-          "cncf-cla: yes",
-          "approved",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8885,
-        "title": "frontend: AuthChooser: Ignore stale authentication results",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8885",
-        "author": "mehdipanjwani7-glitch",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T07:00:35Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 6256,
-        "title": "backend/frontend: Add network-resilient logs and terminal sessions",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6256",
-        "author": "Suyog241005",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T08:35:02Z",
-        "days_since_update": 1,
-        "labels": [
-          "kind/feature",
-          "backend",
-          "frontend",
-          "testing",
-          "oidc",
-          "cncf-cla: yes",
-          "kind/regression",
-          "size/XXL"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
@@ -8211,30 +7435,6 @@
         }
       },
       {
-        "number": 9810,
-        "title": "frontend: k8s: Guard rollback patches with a UID precondition",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9810",
-        "author": "P-r-e-m-i-u-m",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T14:37:06Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
         "number": 8177,
         "title": "frontend: storage: Add CSI and VolumeAttachment views",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/8177",
@@ -8246,54 +7446,6 @@
           "kind/feature",
           "frontend",
           "testing",
-          "cncf-cla: yes",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8776,
-        "title": "frontend: Add FlowSchema and PriorityLevelConfiguration views under Cluster",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8776",
-        "author": "krsatyamthakur-droid",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T18:32:35Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8775,
-        "title": "frontend: Add ServiceCIDR and IPAddress views under Network",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8775",
-        "author": "krsatyamthakur-droid",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T18:33:02Z",
-        "days_since_update": 1,
-        "labels": [
           "cncf-cla: yes",
           "size/XXL"
         ],
@@ -8394,127 +7546,6 @@
         }
       },
       {
-        "number": 8683,
-        "title": "frontend: crd: Fall back to API discovery when listing CRDs is forbidden",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8683",
-        "author": "ubermensch177",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T18:50:47Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XXL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 7021,
-        "title": "frontend: networkpolicy: Show the pods a NetworkPolicy targets",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7021",
-        "author": "krsatyamthakur-droid",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T19:54:10Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "lifecycle/stale",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8682,
-        "title": "frontend: NamespacesAutocomplete: Click name to select exclusively",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8682",
-        "author": "ubermensch177",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T20:18:15Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 8780,
-        "title": "kubeconfig: Support UTF-16 and BOM-prefixed kubeconfig files",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8780",
-        "author": "ubermensch177",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T20:26:41Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/XL"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
-        "number": 9046,
-        "title": "ci: Add Windows runner and fix backend test compatibility",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9046",
-        "author": "syedryaaan",
-        "bucket": "waiting_on_reviewer",
-        "updated_at": "2026-12-23T20:34:32Z",
-        "days_since_update": 1,
-        "labels": [
-          "cncf-cla: yes",
-          "size/M"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": "CHANGES_REQUESTED",
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping reviewer for re-review",
-          "recommended_label": "needs-review",
-          "label_already_applied": false,
-          "recommended_comment": null,
-          "is_tracked": false,
-          "verifiable": true
-        }
-      },
-      {
         "number": 7845,
         "title": "frontend: event: Count events.k8s.io singleton events once",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/7845",
@@ -8562,6 +7593,1226 @@
         ],
         "mergeable": "MERGEABLE",
         "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9046,
+        "title": "ci: Add Windows runner and fix backend test compatibility",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9046",
+        "author": "syedryaaan",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:28Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "kind/feature",
+          "backend",
+          "windows",
+          "testing",
+          "dx",
+          "cncf-cla: yes",
+          "size/M",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8780,
+        "title": "kubeconfig: Support UTF-16 and BOM-prefixed kubeconfig files",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8780",
+        "author": "ubermensch177",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:33Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "frontend",
+          "windows",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8682,
+        "title": "frontend: NamespacesAutocomplete: Click name to select exclusively",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8682",
+        "author": "ubermensch177",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:36Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "a11y",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 7021,
+        "title": "frontend: networkpolicy: Show the pods a NetworkPolicy targets",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7021",
+        "author": "krsatyamthakur-droid",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:43Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "lifecycle/stale",
+          "size/L",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8683,
+        "title": "frontend: crd: Fall back to API discovery when listing CRDs is forbidden",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8683",
+        "author": "ubermensch177",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:51Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "kind/feature",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XXL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8775,
+        "title": "frontend: Add ServiceCIDR and IPAddress views under Network",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8775",
+        "author": "krsatyamthakur-droid",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:39:58Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "plugins",
+          "windows",
+          "testing",
+          "dx",
+          "resourceMap",
+          "cncf-cla: yes",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8776,
+        "title": "frontend: Add FlowSchema and PriorityLevelConfiguration views under Cluster",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8776",
+        "author": "krsatyamthakur-droid",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:40:02Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "plugins",
+          "testing",
+          "cncf-cla: yes",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9810,
+        "title": "frontend: k8s: Guard rollback patches with a UID precondition",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9810",
+        "author": "P-r-e-m-i-u-m",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:40:28Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "security",
+          "testing",
+          "cncf-cla: yes",
+          "size/M",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6256,
+        "title": "backend/frontend: Add network-resilient logs and terminal sessions",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6256",
+        "author": "Suyog241005",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:41:02Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "backend",
+          "frontend",
+          "windows",
+          "testing",
+          "oidc",
+          "e2e-tests",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8885,
+        "title": "frontend: AuthChooser: Ignore stale authentication results",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8885",
+        "author": "mehdipanjwani7-glitch",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:41:08Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "oidc",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9640,
+        "title": "frontend: Slim initial bundle and remove redundant dependencies",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9640",
+        "author": "skoeva",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:41:34Z",
+        "days_since_update": 0,
+        "labels": [
+          "frontend",
+          "dependencies",
+          "plugins",
+          "javascript",
+          "testing",
+          "quality",
+          "performance",
+          "e2e-tests",
+          "headlamp-plugin",
+          "cncf-cla: yes",
+          "approved",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9635,
+        "title": "app: MCP: Stop previous MCP server when switching clusters",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9635",
+        "author": "sakshamshokeen7",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:41:50Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "dependencies",
+          "app",
+          "testing",
+          "e2e-tests",
+          "cncf-cla: yes",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9691,
+        "title": "frontend: Diagnostics: Preserve pod eviction reasons",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9691",
+        "author": "aarav-pathak",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:42:08Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/M",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9170,
+        "title": "frontend: Advanced Search: Keep names when saved search writes fail",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9170",
+        "author": "verdhanyash",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:42:43Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9737,
+        "title": "frontend: project: Keep long names that truncate on a dash",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9737",
+        "author": "lbarrosby",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:42:46Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/S"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9419,
+        "title": "frontend: ClusterChooserPopup: Switch to a cluster picked in multi-cluster view",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9419",
+        "author": "somewherelostt",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:43:22Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9739,
+        "title": "frontend: ResourceQuota: Parse CPU quotas with the k suffix",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9739",
+        "author": "learnerabhinavdwivedi-droid",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:43:41Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/S",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8808,
+        "title": "frontend: Sidebar: Add unit tests for NavigationTabs, useSidebarItems",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8808",
+        "author": "Anurag1428",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:43:47Z",
+        "days_since_update": 0,
+        "labels": [
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9484,
+        "title": "backend: serviceproxy: Restrict redirects to service origin",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9484",
+        "author": "anuraggdubey",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:43:49Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "security",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9525,
+        "title": "frontend: registry: Fix deprecated API replacement hints",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9525",
+        "author": "bartan34",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:44:27Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "plugins",
+          "testing",
+          "cncf-cla: yes",
+          "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9733,
+        "title": "frontend: RollbackButton: Keep revision history stable across watch updates",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9733",
+        "author": "dipansumishra9797-sudo",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:44:30Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8837,
+        "title": "frontend: Resource: Let env override envFrom variables",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8837",
+        "author": "Darshanpawar7",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:44:38Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8817,
+        "title": "frontend: resourceMap: Add tests for GraphView and relations",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8817",
+        "author": "r0c0y",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:44:41Z",
+        "days_since_update": 0,
+        "labels": [
+          "frontend",
+          "testing",
+          "resourceMap",
+          "cncf-cla: yes",
+          "size/XL",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 7412,
+        "title": "frontend: EditorDialog: Report all failures on multi-resource apply",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/7412",
+        "author": "beep-boopp",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:44:46Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8309,
+        "title": "frontend: i18n: Add missing Turkish glossary translations",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8309",
+        "author": "bartan34",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:45:00Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "i18n",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8512,
+        "title": "frontend: k8s: Prevent stale cluster pagination updates",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8512",
+        "author": "Akshitasagar07",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:45:07Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8872,
+        "title": "docs: tutorials/development: Align Node version, Windows setup, and start scripts",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8872",
+        "author": "Akshitasagar07",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:45:09Z",
+        "days_since_update": 0,
+        "labels": [
+          "documentation",
+          "plugins",
+          "windows",
+          "cncf-cla: yes",
+          "size/S"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9137,
+        "title": "frontend: Settings: Translate hardcoded strings in cluster settings",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9137",
+        "author": "03abhishek-kumar",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:45:47Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "a11y",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6763,
+        "title": "frontend: gate Gateway API sidebar entry on cluster API discovery",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6763",
+        "author": "rootp1",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:03Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "kind/feature",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9253,
+        "title": "frontend: apply: Report the create error when update finds nothing",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9253",
+        "author": "Darshanpawar7",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:12Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9026,
+        "title": "frontend: CronJob: Spawn Jobs without blocking owner deletion",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9026",
+        "author": "Darshanpawar7",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:20Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/S"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8838,
+        "title": "frontend: Event: Find kubelet events of a Node again",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8838",
+        "author": "Darshanpawar7",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:22Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9702,
+        "title": "frontend: NetworkPolicyList: Derive Type from policyTypes",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9702",
+        "author": "mayurgalhate",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:31Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6591,
+        "title": "frontend: ErrorPage: fix heading nesting for rich messages",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6591",
+        "author": "rootp1",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:35Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "a11y",
+          "testing",
+          "cncf-cla: yes",
+          "lifecycle/stale",
+          "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6461,
+        "title": "backend: k8cache: derive real API group/scope in cached auth error responses",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6461",
+        "author": "rootp1",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:37Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "testing",
+          "cncf-cla: yes",
+          "lifecycle/stale",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 6618,
+        "title": "app: MCP: Add permissions center",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/6618",
+        "author": "rootp1",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:44Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "security",
+          "app",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9069,
+        "title": "frontend: Keep SimpleTable pagination in sync with URL",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9069",
+        "author": "CygnusMaximillian",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:46:49Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9070,
+        "title": "frontend: Preserve settings view event semantics",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9070",
+        "author": "CygnusMaximillian",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:47:29Z",
+        "days_since_update": 0,
+        "labels": [
+          "frontend",
+          "testing",
+          "quality",
+          "cncf-cla: yes",
+          "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 5927,
+        "title": "make application logo clickable",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/5927",
+        "author": "CygnusMaximillian",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:47:32Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "kind/feature",
+          "backend",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "lifecycle/stale",
+          "size/XXL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 8990,
+        "title": "backend: plugins: Stop watcher goroutines and close event channels on cancel",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/8990",
+        "author": "mahesh-09-12",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:47:40Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "plugins",
+          "testing",
+          "cncf-cla: yes",
+          "size/L",
+          "collab"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9091,
+        "title": "frontend: api/v2: Pause Kubernetes watches in hidden tabs",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9091",
+        "author": "sentoz",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:47:57Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/feature",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/XL"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": "CHANGES_REQUESTED",
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9677,
+        "title": "backend: portforward: Retry transient Pod status failures",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9677",
+        "author": "anuraggdubey",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:48:09Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "testing",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping reviewer for re-review",
+          "recommended_label": "needs-review",
+          "label_already_applied": false,
+          "recommended_comment": null,
+          "is_tracked": false,
+          "verifiable": true
+        }
+      },
+      {
+        "number": 9138,
+        "title": "app: Read the kubeconfig path given as an argument again",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9138",
+        "author": "Pulkit7070",
+        "bucket": "waiting_on_reviewer",
+        "updated_at": "2026-12-24T22:48:19Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "app",
+          "testing",
+          "oidc",
+          "cncf-cla: yes",
+          "kind/regression",
+          "size/L"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
         "check_state": "PENDING",
         "action": {
           "priority": "ping reviewer for re-review",
@@ -8850,7 +9101,7 @@
         "author": "arshil42",
         "bucket": "waiting_on_author",
         "updated_at": "2026-12-04T22:30:17Z",
-        "days_since_update": 19,
+        "days_since_update": 20,
         "labels": [
           "cncf-cla: yes",
           "size/XL"
@@ -9081,30 +9332,6 @@
         }
       },
       {
-        "number": 9641,
-        "title": "portforward: Handle error responses and nil slice in list",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9641",
-        "author": "ekanshbannsal",
-        "bucket": "waiting_on_author",
-        "updated_at": "2026-12-18T15:36:03Z",
-        "days_since_update": 6,
-        "labels": [
-          "cncf-cla: yes",
-          "size/L"
-        ],
-        "mergeable": "MERGEABLE",
-        "review_decision": null,
-        "check_state": "PENDING",
-        "action": {
-          "priority": "ping author for response",
-          "recommended_label": null,
-          "label_already_applied": false,
-          "recommended_comment": "Friendly ping \u2014 there's reviewer feedback above that's waiting for\na response. Please take a look when you have a moment.\n",
-          "is_tracked": false,
-          "verifiable": false
-        }
-      },
-      {
         "number": 8224,
         "title": "backend: portforward: Return 403/404 instead of 500",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/8224",
@@ -9166,11 +9393,43 @@
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9659",
         "author": "AvikSrivastava10",
         "bucket": "waiting_on_author",
-        "updated_at": "2026-12-23T13:55:37Z",
-        "days_since_update": 1,
+        "updated_at": "2026-12-24T22:40:31Z",
+        "days_since_update": 0,
         "labels": [
+          "kind/bug",
+          "frontend",
+          "testing",
           "cncf-cla: yes",
+          "kind/regression",
           "size/M"
+        ],
+        "mergeable": "MERGEABLE",
+        "review_decision": null,
+        "check_state": "PENDING",
+        "action": {
+          "priority": "ping author for response",
+          "recommended_label": null,
+          "label_already_applied": false,
+          "recommended_comment": "Friendly ping \u2014 there's reviewer feedback above that's waiting for\na response. Please take a look when you have a moment.\n",
+          "is_tracked": false,
+          "verifiable": false
+        }
+      },
+      {
+        "number": 9641,
+        "title": "portforward: Handle error responses and nil slice in list",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9641",
+        "author": "ekanshbannsal",
+        "bucket": "waiting_on_author",
+        "updated_at": "2026-12-24T22:47:24Z",
+        "days_since_update": 0,
+        "labels": [
+          "kind/bug",
+          "backend",
+          "frontend",
+          "testing",
+          "cncf-cla: yes",
+          "size/L"
         ],
         "mergeable": "MERGEABLE",
         "review_decision": null,
